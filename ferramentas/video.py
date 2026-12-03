@@ -2,7 +2,6 @@
 # Uso:  python3 video.py roteiro.json   ->  gera <nome>.html, <nome>.wav e <nome>-final.mp4 (1080x1920, 30 fps, com som)
 # Formato do roteiro: veja exemplos/ (cenas: gancho, lista, numero, punch, cta; som: normal | natal | reveillon)
 import json,sys,os,subprocess
-from som import *
 from ritmo import ritmo
 AQUI=os.path.dirname(os.path.abspath(__file__))
 CSS='''body{margin:0}.emo{font-family:'Noto Color Emoji';line-height:1}
@@ -19,33 +18,38 @@ def batidas(c):
     if c['tipo']=='punch': return [c.get('bate',1.4)]
     return [0.05]
 def audio(nome,v):
-    est=v.get('som','normal'); D=sum(c['dur'] for c in v['cenas']); mx=Mix(D); t0=0
-    bpm={'natal':112,'reveillon':124,'normal':118}[est]
+    """Trilha com efeitos e músicas reais (CC0) de sons/. Estilos: normal, comedia, natal, reveillon."""
+    from som2 import Mixer, MUSICA_DO_ESTILO
+    est=v.get('som','normal'); D=sum(c['dur'] for c in v['cenas']); mx=Mixer(D); t0=0
+    trilha=MUSICA_DO_ESTILO.get(est,'now-thats-automation'); ini=v.get('musicaInicio',12.0); tm=None
+    def fecha_musica(ate):
+        nonlocal tm
+        if tm is not None and ate-tm>0.3: mx.musica(trilha,tm,ate,inicio=ini+tm,ganho=0.42)
+        tm=None
     for c in v['cenas']:
-        d=c['dur']; tp=c['tipo']
-        if tp=='punch' and c.get('fundo','creme')!='creme':   # suspense até a batida
-            b=c.get('bate',1.4); mx.add(drone(b+0.3,0.12,36),t0)
-            for k in range(int(b/0.25)): mx.add(tique(0.12),t0+k*0.25)
-            mx.add(whoosh(0.35,0.22),t0+b-0.3); mx.add(hit(0.85),t0+b)
-            groove(mx,t0+b,t0+d,bpm=bpm)
+        d=c['dur']; tp=c['tipo']; escuro=c.get('fundo','creme')!='creme'
+        mx.efeito('whoosh',t0-0.15,0.55)
+        if tp=='punch' and escuro:            # suspense: corta a música, relógio + subida, impacto na piada
+            fecha_musica(t0); b=c.get('bate',1.4)
+            mx.efeito('relogio',t0,0.35,corte=b); mx.efeito('ronco-grave',t0,0.25,corte=b)
+            mx.efeito('subida-2s',t0+b-2.0,0.6); mx.efeito('impacto',t0+b,0.95); mx.efeito('grave-808',t0+b,0.7)
+            if est=='comedia' or c.get('risada'): mx.efeito('tum-dum-tss',t0+b+0.9,0.7)
+            tm=t0+b
         elif tp=='punch':
-            b=c.get('bate',1.4); mx.add(pad((60,64,67),b,0.05),t0); mx.add(whoosh(0.35,0.2),t0+b-0.3); mx.add(pop(0.6,1100),t0+b)
-            groove(mx,t0+b,t0+d,bpm=bpm)
+            if tm is None: tm=t0
+            b=c.get('bate',1.4); mx.efeito('subida-1s',t0+b-1.0,0.45); mx.efeito('pop-bolha',t0+b,0.8,duck=0.5); mx.efeito('grave-808-curto',t0+b,0.5)
         else:
-            groove(mx,t0,t0+d,bpm=bpm)
+            if tm is None: tm=t0
+            if tp=='gancho': mx.efeito('boom',t0+0.05,0.8,duck=0.6)
             if tp=='lista':
-                for x in batidas(c): mx.add(whoosh(0.25,0.15),t0+x-0.22); mx.add(pop(0.55,800+60*int(x)),t0+x)
-            if tp=='numero': mx.add(whoosh(0.5,0.25),t0); mx.add(hit(0.6),t0+0.15)
-            if tp=='gancho': mx.add(pop(0.5,900),t0+0.1)
-            if tp=='cta': mx.add(tada(0.28),t0)
-        if est=='natal':
-            B=60/bpm; k=0
-            while t0+k*B/2<t0+d: mx.add(guizo(0.09 if k%2 else 0.13),t0+k*B/2); k+=1
-            if tp in ('gancho','cta'): jingle(mx,t0+0.2,bpm,0.15,ate=t0+d)
-        if est=='reveillon' and c.get('enfeite')=='fogos':
-            for k,x in enumerate((0.3,1.1,1.9)): mx.add(boom(0.45),t0+x,1,(-0.5,0.5,0)[k])
+                for i,x in enumerate(batidas(c)): mx.efeito('pop',t0+x,0.8,duck=0.3,pan=(-0.3 if i%2 else 0.3)); mx.efeito('swipe',t0+x-0.12,0.35)
+            if tp=='numero': mx.efeito('contador',t0+0.2,0.5,corte=0.9); mx.efeito('numero-pousa',t0+1.0,0.8,duck=0.4)
+            if tp=='cta': mx.efeito('vinheta',t0+0.1,0.6,duck=0.4); mx.efeito('pop-desenho',t0+1.9,0.7)
+        if est=='natal' and tp in ('gancho','cta'): mx.efeito('brilho',t0+0.2,0.45); mx.efeito('sino',t0+0.4,0.3)
+        if est=='reveillon' and c.get('enfeite')=='fogos': mx.efeito('fogos',t0+0.2,0.55); mx.efeito('estouro-festa',t0+0.1,0.5)
         t0+=d
-    mx.save(nome+'.wav')
+    fecha_musica(D)
+    mx.salvar(nome+'.wav')
 
 if __name__=='__main__':
     arq=os.path.abspath(sys.argv[1]); v=ritmo(json.load(open(arq))); nome=os.path.splitext(os.path.basename(arq))[0]

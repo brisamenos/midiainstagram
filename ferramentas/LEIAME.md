@@ -12,7 +12,7 @@ Gera `<nome>-final.mp4` (1080x1920, 30 fps, H.264 + AAC) e prévias `previa-<nom
 Confira as prévias antes de publicar.
 
 Roteiro (veja `exemplos/`):
-- `som`: `normal` | `natal` (guizos + Jingle Bells, domínio público) | `reveillon` (fogos)
+- `som`: `normal` | `comedia` | `natal` | `reveillon` (escolhe a música de fundo e os efeitos; ver `sons/LEIAME.md`). Em cena `punch`, `"risada": true` coloca o "tum-dum-tss".
 - `cenas`: lista de cenas, cada uma com `tipo`, `dur` (segundos) e `fundo` (`creme`, `escuro`, `natal`, `verde`, `noite`, `grad`)
   - `gancho`: `pre`, `linhas`, `gradDe`, `emoji`, `tam`, `top`
   - `lista`: `titulo`, `itens` [[emoji, texto, subtexto?]], `inicio`, `passo`, `itensTop`, `passoY`
@@ -39,6 +39,6 @@ Copie a estrutura, escreva o HTML e tire o print com Playwright em 1080 de largu
 ## Regras
 
 - Nada de foto de pessoa real, personagem ou marca de terceiros. Use o bordão/formato do meme com arte própria.
-- Som sempre próprio (sintetizado em `som.py`), sem música de terceiros.
+- Som: efeitos e músicas reais de uso livre (CC0) em `sons/`, mixados por `som2.py` (o `video.py` já usa). Nada de música comercial de terceiros. O Igor achou o som sintetizado antigo/feio: não use mais o `som.py`.
 - Nada de política, tragédia ou assunto sensível, mesmo que esteja em alta.
 - Não prometer preço, prazo ou recurso que o EstimaFood não tem.
