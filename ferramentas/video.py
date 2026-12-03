@@ -3,6 +3,7 @@
 # Formato do roteiro: veja exemplos/ (cenas: gancho, lista, numero, punch, cta; som: normal | natal | reveillon)
 import json,sys,os,subprocess
 from som import *
+from ritmo import ritmo
 AQUI=os.path.dirname(os.path.abspath(__file__))
 CSS='''body{margin:0}.emo{font-family:'Noto Color Emoji';line-height:1}
 .cena{position:absolute;inset:0;opacity:0;overflow:hidden}
@@ -47,7 +48,7 @@ def audio(nome,v):
     mx.save(nome+'.wav')
 
 if __name__=='__main__':
-    arq=sys.argv[1]; v=json.load(open(arq)); nome=os.path.splitext(os.path.basename(arq))[0]
+    arq=os.path.abspath(sys.argv[1]); v=ritmo(json.load(open(arq))); nome=os.path.splitext(os.path.basename(arq))[0]
     os.chdir(AQUI)
     html=f'''<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><title>{nome}</title><link rel="stylesheet" href="kit.css"><style>{CSS}</style></head>
 <body><div class="pg story" id="pg"></div><script>window.CFG={json.dumps(v,ensure_ascii=False)}</script><script src="motor.js"></script></body></html>'''

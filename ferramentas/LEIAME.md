@@ -21,7 +21,8 @@ Roteiro (veja `exemplos/`):
   - `cta`: `logo`, `titulo`, `texto`, `botao`
   - `enfeite`: `neve` ou `fogos`
 - Emoji nunca dentro de linha com degradê (`gradDe`): use o campo `emoji`.
-- Duração ideal: 12 a 16 s. O gancho nos 2 primeiros segundos.
+- Ritmo de leitura: `ritmo.py` aumenta sozinho o tempo de cada cena para dar tempo de ler (o Igor pediu: nada de texto passando rápido). Resultado típico: 20 a 30 s. O gancho continua nos 2 primeiros segundos.
+- Frases curtas: no máximo ~8 palavras por item de lista e ~15 no `setup`.
 
 ## Artes (feed 1080x1350, story 1080x1920)
 

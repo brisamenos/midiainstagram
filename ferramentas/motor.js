@@ -98,8 +98,8 @@ function render(t){
     }
     if(c.tipo==='cta'){
       P.t.style.opacity=cl(d/0.2); P.t.style.transform=`scale(${0.75+0.25*back(d/0.45)})`;
-      P.x.style.opacity=cl((d-0.5)/0.3); P.x.style.transform=`translateY(${(1-eo((d-0.5)/0.4))*30}px)`;
-      P.p.style.opacity=cl((d-0.9)/0.2); P.p.style.transform=`scale(${(0.6+0.4*back((d-0.9)/0.4))*(1+0.04*Math.sin(d*7))}) rotate(-3deg)`;
+      P.x.style.opacity=cl((d-0.9)/0.3); P.x.style.transform=`translateY(${(1-eo((d-0.9)/0.4))*30}px)`;
+      P.p.style.opacity=cl((d-1.9)/0.2); P.p.style.transform=`scale(${(0.6+0.4*back((d-1.9)/0.4))*(1+0.04*Math.sin(d*7))}) rotate(-3deg)`;
     }
   });
 }
