@@ -1,0 +1,74 @@
+{
+ "som": "natal",
+ "cenas": [
+  {
+   "tipo": "punch",
+   "fundo": "verde",
+   "enfeite": "neve",
+   "dur": 3.0,
+   "setup": "Expectativa pro dia 24:",
+   "setupTop": 450,
+   "punch": [
+    "Ceia em família",
+    "e paz"
+   ],
+   "gradDe": 9,
+   "punchTop": 700,
+   "tam": 128,
+   "bate": 0.8,
+   "giro": -2,
+   "emoji": "🎄🥂",
+   "emojiTop": 1150,
+   "tremor": 0.3
+  },
+  {
+   "tipo": "punch",
+   "fundo": "natal",
+   "enfeite": "neve",
+   "dur": 3.6,
+   "setup": "Realidade às 20h do dia 24:",
+   "setupTop": 450,
+   "punch": [
+    "147 pedidos",
+    "de chester",
+    "no WhatsApp"
+   ],
+   "gradDe": 9,
+   "punchTop": 640,
+   "tam": 150,
+   "bate": 1.0,
+   "emoji": "🥵📱",
+   "emojiTop": 1250
+  },
+  {
+   "tipo": "punch",
+   "fundo": "creme",
+   "dur": 2.8,
+   "setup": "Esse Natal pode ser diferente:",
+   "punch": [
+    "Pedido pelo link,",
+    "comanda sozinha"
+   ],
+   "gradDe": 1,
+   "bate": 1.0,
+   "tam": 116,
+   "emoji": "😌",
+   "emojiTop": 1250
+  },
+  {
+   "tipo": "cta",
+   "fundo": "creme",
+   "dur": 3.4,
+   "logo": true,
+   "logoTop": 250,
+   "titulo": [
+    "Seu delivery",
+    "pronto pro Natal"
+   ],
+   "texto": "Teste o EstimaFood <b>antes do movimento de fim de ano.</b>",
+   "botao": "Comenta eu quero",
+   "top": 560,
+   "tam": 130
+  }
+ ]
+}

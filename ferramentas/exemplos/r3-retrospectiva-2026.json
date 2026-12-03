@@ -1,0 +1,80 @@
+{
+ "som": "normal",
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fundo": "grad",
+   "dur": 2.6,
+   "pre": "Chegou a sua",
+   "preTop": 430,
+   "linhas": [
+    "Retrospectiva",
+    "2026",
+    "do delivery"
+   ],
+   "gradDe": 9,
+   "top": 530,
+   "tam": 170,
+   "emoji": "🎁",
+   "emojiTop": 1200
+  },
+  {
+   "tipo": "numero",
+   "fundo": "escuro",
+   "dur": 2.5,
+   "rot": "Você passou",
+   "num": "312",
+   "desc": "horas respondendo WhatsApp",
+   "emoji": "📱"
+  },
+  {
+   "tipo": "numero",
+   "fundo": "verde",
+   "dur": 2.5,
+   "rot": "Você anotou",
+   "num": "4.870",
+   "desc": "pedidos no papel",
+   "emoji": "📝"
+  },
+  {
+   "tipo": "numero",
+   "fundo": "noite",
+   "dur": 2.7,
+   "rot": "Seu bordão do ano:",
+   "num": "\"Já já sai\"",
+   "tam": 190,
+   "descTop": 920,
+   "desc": "dito umas 1.200 vezes",
+   "emoji": "🗣️"
+  },
+  {
+   "tipo": "punch",
+   "fundo": "creme",
+   "dur": 2.8,
+   "setup": "Em 2027, que tal uma retrospectiva diferente?",
+   "punch": [
+    "Mais pedido,",
+    "menos correria"
+   ],
+   "gradDe": 1,
+   "bate": 1.1,
+   "emoji": "🚀",
+   "emojiTop": 1250
+  },
+  {
+   "tipo": "cta",
+   "fundo": "creme",
+   "dur": 3.4,
+   "logo": true,
+   "logoTop": 250,
+   "titulo": [
+    "Teste o",
+    "EstimaFood"
+   ],
+   "texto": "Cardápio digital, <b>comanda automática e robô no WhatsApp.</b>",
+   "botao": "Comenta eu quero",
+   "top": 560,
+   "tam": 130
+  }
+ ]
+}

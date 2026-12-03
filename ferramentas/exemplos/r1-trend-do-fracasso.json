@@ -1,0 +1,90 @@
+{
+ "som": "normal",
+ "cenas": [
+  {
+   "tipo": "gancho",
+   "fundo": "escuro",
+   "dur": 2.8,
+   "pre": "A trend do fracasso, versão delivery:",
+   "preTop": 360,
+   "linhas": [
+    "Retrospectiva",
+    "dos meus",
+    "fracassos",
+    "de 2026"
+   ],
+   "gradDe": 1,
+   "top": 450,
+   "tam": 165,
+   "emoji": "📉🫠",
+   "emojiTop": 1250
+  },
+  {
+   "tipo": "lista",
+   "fundo": "escuro",
+   "dur": 5.8,
+   "titulo": [
+    "Em 2026 eu…"
+   ],
+   "gradDe": 0,
+   "top": 250,
+   "tam": 120,
+   "itensTop": 480,
+   "passoY": 180,
+   "inicio": 0.6,
+   "passo": 0.95,
+   "itens": [
+    [
+     "📝",
+     "Anotei pedido em guardanapo"
+    ],
+    [
+     "🧾",
+     "Mandei o x&#8209;tudo pro endereço errado"
+    ],
+    [
+     "📱",
+     "Deixei cliente no vácuo no WhatsApp"
+    ],
+    [
+     "💸",
+     "Paguei taxa alta de aplicativo"
+    ],
+    [
+     "🍟",
+     "Esqueci a batata. De novo."
+    ]
+   ]
+  },
+  {
+   "tipo": "punch",
+   "fundo": "creme",
+   "dur": 2.8,
+   "setup": "Mas tudo bem, porque em 2027…",
+   "punch": [
+    "o pedido",
+    "se organiza",
+    "sozinho"
+   ],
+   "gradDe": 1,
+   "bate": 1.0,
+   "emoji": "😌",
+   "emojiTop": 1350
+  },
+  {
+   "tipo": "cta",
+   "fundo": "creme",
+   "dur": 3.4,
+   "logo": true,
+   "logoTop": 250,
+   "titulo": [
+    "Cardápio digital,",
+    "comanda e robô"
+   ],
+   "texto": "Tudo num sistema só, <b>pra 2027 não repetir 2026.</b>",
+   "botao": "Comenta eu quero",
+   "top": 560,
+   "tam": 130
+  }
+ ]
+}
