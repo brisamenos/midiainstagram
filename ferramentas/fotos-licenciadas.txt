@@ -1,0 +1,11 @@
+Fotos Adobe Stock (gratuitas, licença padrão) usadas nos vídeos EstimaFood
+635793752 homem-preocupado-celular | 611894726 homem-irritado-celular | 1731131687 mulher-feliz-burger
+1869494565 burger-escuro | 216158060 entrega-porta | 288519647 noel-relogio | 526037726 noel-apontando
+422634310 pizza-queijo | 1892422542 dono-balcao | 484899922 mulher-cheirando-burger
+570391611 cozinheira-cansada | 681288217 mulher-estressada-cozinha | 399058679 homem-comemorando
+295940567 ceia-familia | 365365352 motoboy-andando | 394703095 motoboy-amarelo
+477275696 mulher-caixa-decepcionada | 444679532 atendente-telefone | 544235063 mulher-celular-pizza
+563856853 comandas-cozinha | 287368666 homem-audio | 447594306 homem-rezando | 399073090 homem-dinheiro
+296152843 mulher-rindo-apontando | 186340298 mulher-chocada | 573799370 mulher-pov-caixa
+
+Para baixar de novo (não gasta licença): asset_license_and_download_stock(ID, size "1600") -> asset_inline_preview(url, size 1600, jpegQuality 95) -> salvar como fotos/<nome>.jpg e rodar prep_fotos.py fotos

@@ -1,0 +1,94 @@
+{
+ "musica": "magic-town",
+ "musicaInicio": 6,
+ "cenas": [
+  {
+   "dur": 4.6,
+   "versus": {
+    "foto1": "burger-escuro",
+    "pos1": "50% 58%",
+    "rot1": "O que eu pedi",
+    "foto2": "mulher-pov-caixa",
+    "pos2": "50% 40%",
+    "rot2": "O que eu recebi",
+    "em": 1.8
+   },
+   "semSombra": true
+  },
+  {
+   "dur": 4.6,
+   "foto": "mulher-caixa-decepcionada",
+   "pos": "50% 50%",
+   "tag": "O que eu recebi",
+   "lead": "Pedi sem cebola…",
+   "big": [
+    "veio com",
+    "cebola"
+   ]
+  },
+  {
+   "dur": 5.6,
+   "foto": "homem-irritado-celular",
+   "pos": "40% 50%",
+   "chat": {
+    "nome": "Cliente",
+    "msgs": [
+     "Meu troco veio errado",
+     "E cadê a coca??"
+    ],
+    "y": 700
+   },
+   "lead": "E o troco?",
+   "big": [
+    "veio errado"
+   ],
+   "textoTopo": 1330,
+   "tempos": {
+    "lead": 2.9,
+    "big": 3.4
+   }
+  },
+  {
+   "dur": 4.4,
+   "foto": "mulher-chocada",
+   "pos": "53% 50%",
+   "lead": "E o endereço…",
+   "big": [
+    "foi pro",
+    "vizinho"
+   ]
+  },
+  {
+   "dur": 4.6,
+   "foto": "comandas-cozinha",
+   "pos": "50% 50%",
+   "lead": "O problema não é a cozinha.",
+   "big": [
+    "é o pedido",
+    "bagunçado"
+   ],
+   "tempos": {
+    "big": 1.4
+   }
+  },
+  {
+   "dur": 7.0,
+   "foto": "mulher-feliz-burger",
+   "pos": "50% 40%",
+   "logo": true,
+   "lead": "Com o cardápio digital:",
+   "chips": [
+    "O cliente monta o pedido",
+    "Chega certo na comanda",
+    "Troco e endereço sem erro"
+   ],
+   "textoTopo": 1060,
+   "cta": "Comenta eu quero",
+   "ctaEm": 3.6,
+   "sombra": "height:54%",
+   "tempos": {
+    "lead": 0.2
+   }
+  }
+ ]
+}

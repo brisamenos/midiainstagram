@@ -1,0 +1,99 @@
+{
+ "musica": "jingle",
+ "cenas": [
+  {
+   "dur": 4.2,
+   "foto": "homem-dinheiro",
+   "pos": "34% 50%",
+   "lead": "Dezembro chegou e",
+   "big": [
+    "o 13º",
+    "caiu"
+   ]
+  },
+  {
+   "dur": 4.2,
+   "foto": "homem-comemorando",
+   "pos": "34% 50%",
+   "lead": "E o cliente já sabe",
+   "big": [
+    "o que vai",
+    "pedir hoje"
+   ]
+  },
+  {
+   "dur": 4.0,
+   "foto": "pizza-queijo",
+   "pos": "82% 50%",
+   "modo": "plano",
+   "lead": "Pizza, hambúrguer,",
+   "big": [
+    "combo",
+    "família"
+   ]
+  },
+  {
+   "dur": 4.8,
+   "foto": "mulher-chocada",
+   "pos": "53% 50%",
+   "lead": "Mas aí ele abre o seu cardápio…",
+   "big": [
+    "e é um"
+   ],
+   "big2": [
+    "PDF"
+   ],
+   "tamBig2": 220,
+   "tempos": {
+    "big": 1.4,
+    "big2": 2.4
+   }
+  },
+  {
+   "dur": 5.4,
+   "foto": "mulher-celular-pizza",
+   "pos": "45% 50%",
+   "modo": "plano",
+   "brilho": 0.6,
+   "celular": {
+    "tela": "tela-cardapio",
+    "x": 260,
+    "y": 150,
+    "w": 560,
+    "rolar": 500,
+    "rolarEm": 1.6,
+    "rolarDur": 2.6
+   },
+   "lead": "Cardápio digital:",
+   "big": [
+    "foto, preço",
+    "e pedido"
+   ],
+   "tamBig": 112,
+   "textoTopo": 1400,
+   "tempos": {
+    "lead": 1.0,
+    "big": 1.5
+   }
+  },
+  {
+   "dur": 7.0,
+   "foto": "dono-balcao",
+   "pos": "50% 20%",
+   "logo": true,
+   "lead": "Com o EstimaFood:",
+   "chips": [
+    "Pronto pro movimento do 13º",
+    "Pedido direto no painel",
+    "Comanda sai sozinha"
+   ],
+   "textoTopo": 1060,
+   "cta": "Comenta eu quero",
+   "ctaEm": 3.6,
+   "sombra": "height:54%",
+   "tempos": {
+    "lead": 0.2
+   }
+  }
+ ]
+}

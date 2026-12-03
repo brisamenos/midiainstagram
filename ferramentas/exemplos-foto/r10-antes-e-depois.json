@@ -1,0 +1,166 @@
+{
+ "musica": "casual-afternoon",
+ "musicaInicio": 10,
+ "cenas": [
+  {
+   "dur": 4.4,
+   "versus": {
+    "foto1": "homem-preocupado-celular",
+    "pos1": "36% 35%",
+    "rot1": "Antes",
+    "foto2": "dono-balcao",
+    "pos2": "50% 22%",
+    "rot2": "Depois",
+    "em": 1.6
+   },
+   "semSombra": true
+  },
+  {
+   "dur": 4.8,
+   "foto": "homem-irritado-celular",
+   "pos": "40% 50%",
+   "bolhas": [
+    [
+     "Cliente",
+     "Tem x-tudo?",
+     90,
+     330
+    ],
+    [
+     "Maria",
+     "Manda o cardápio",
+     560,
+     420
+    ],
+    [
+     "João",
+     "Aceita Pix?",
+     120,
+     520
+    ],
+    [
+     "Cliente",
+     "Oi??",
+     640,
+     600
+    ],
+    [
+     "Ana",
+     "Quero 2 pizzas",
+     80,
+     700
+    ]
+   ],
+   "tag": "Antes",
+   "lead": "5 mensagens pra",
+   "big": [
+    "um pedido"
+   ],
+   "textoTopo": 1300,
+   "tempos": {
+    "tag": 1.6,
+    "lead": 1.8,
+    "big": 2.3
+   }
+  },
+  {
+   "dur": 4.8,
+   "foto": "mulher-estressada-cozinha",
+   "pos": "29% 50%",
+   "comanda": {
+    "linhas": [
+     "PEDIDO #???",
+     "1x X-Tudo (sem o quê?)",
+     "1x Coca… 2L ou lata?",
+     "Rua… Flores? 12?"
+    ],
+    "carimbo": "Errado",
+    "carimboEm": 2.6,
+    "st": "top:800px;left:280px"
+   },
+   "tag": "Antes",
+   "lead": "Anotado no papel…",
+   "big": [
+    "e errado"
+   ],
+   "textoTopo": 1300,
+   "tempos": {
+    "tag": 0.8,
+    "lead": 1.1,
+    "big": 1.6
+   }
+  },
+  {
+   "dur": 5.2,
+   "cor": "roxo",
+   "bokeh": [
+    "#FF8A00",
+    "#EC4899",
+    "#FFC15A"
+   ],
+   "celular": {
+    "tela": "tela-cardapio",
+    "x": 260,
+    "y": 130,
+    "w": 560,
+    "rolar": 420,
+    "rolarEm": 1.6,
+    "rolarDur": 2.4,
+    "giro": 0
+   },
+   "tag": "Depois",
+   "lead": "1 link:",
+   "big": [
+    "o cliente",
+    "pede sozinho"
+   ],
+   "textoTopo": 1420,
+   "tamBig": 120,
+   "tempos": {
+    "tag": 0.5,
+    "lead": 0.8,
+    "big": 1.2
+   }
+  },
+  {
+   "dur": 5.0,
+   "foto": "comandas-cozinha",
+   "pos": "50% 50%",
+   "brilho": 0.6,
+   "comanda": {
+    "img": "comanda"
+   },
+   "tag": "Depois",
+   "lead": "Pedido no painel e",
+   "big": [
+    "comanda",
+    "impressa"
+   ],
+   "textoTopo": 1400,
+   "tempos": {
+    "tag": 1.0,
+    "lead": 1.3,
+    "big": 1.8
+   }
+  },
+  {
+   "dur": 7.0,
+   "foto": "mulher-cheirando-burger",
+   "pos": "50% 40%",
+   "logo": true,
+   "lead": "Com o EstimaFood:",
+   "chips": [
+    "Menos mensagem",
+    "Nada de anotar",
+    "Pedido certo"
+   ],
+   "textoTopo": 1060,
+   "cta": "Comenta eu quero",
+   "ctaEm": 3.6,
+   "sombra": "height:54%",
+   "tempos": {
+    "lead": 0.2
+   }
+  }
+ ]
+}

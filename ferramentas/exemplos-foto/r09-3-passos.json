@@ -1,0 +1,130 @@
+{
+ "musica": "casual-afternoon",
+ "cenas": [
+  {
+   "dur": 4.4,
+   "foto": "mulher-celular-pizza",
+   "pos": "45% 50%",
+   "tag": "Como funciona",
+   "lead": "Como o pedido chega",
+   "big": [
+    "no seu",
+    "delivery"
+   ]
+  },
+  {
+   "dur": 5.2,
+   "cor": "roxo",
+   "bokeh": [
+    "#8B5CF6",
+    "#FF8A00",
+    "#EC4899"
+   ],
+   "celular": {
+    "tela": "tela-cardapio",
+    "x": 260,
+    "y": 130,
+    "w": 560,
+    "rolar": 420,
+    "rolarEm": 2.2,
+    "rolarDur": 2.0,
+    "toques": [
+     [
+      1.6,
+      300,
+      900
+     ]
+    ],
+    "giro": 0
+   },
+   "tag": "Passo 1",
+   "lead": "O cliente abre o link",
+   "big": [
+    "e escolhe"
+   ],
+   "textoTopo": 1420,
+   "tempos": {
+    "tag": 0.5,
+    "lead": 0.8,
+    "big": 1.3
+   }
+  },
+  {
+   "dur": 5.2,
+   "cor": "roxo",
+   "bokeh": [
+    "#8B5CF6",
+    "#FF8A00",
+    "#EC4899"
+   ],
+   "celular": {
+    "tela": "tela-pagamento",
+    "x": 260,
+    "y": 130,
+    "w": 560,
+    "rolar": 180,
+    "rolarEm": 1.2,
+    "rolarDur": 1.6,
+    "toques": [
+     [
+      3.4,
+      280,
+      1110
+     ]
+    ],
+    "giro": 0
+   },
+   "tag": "Passo 2",
+   "lead": "Coloca endereço e pagamento",
+   "big": [
+    "e confirma"
+   ],
+   "textoTopo": 1420,
+   "tempos": {
+    "tag": 0.5,
+    "lead": 0.8,
+    "big": 1.3
+   }
+  },
+  {
+   "dur": 5.4,
+   "foto": "comandas-cozinha",
+   "pos": "50% 50%",
+   "brilho": 0.6,
+   "comanda": {
+    "img": "comanda"
+   },
+   "tag": "Passo 3",
+   "lead": "O pedido cai no painel e",
+   "big": [
+    "a comanda",
+    "sai sozinha"
+   ],
+   "textoTopo": 1400,
+   "tempos": {
+    "tag": 1.0,
+    "lead": 1.3,
+    "big": 1.8
+   }
+  },
+  {
+   "dur": 7.0,
+   "foto": "dono-balcao",
+   "pos": "50% 20%",
+   "logo": true,
+   "lead": "Pronto. Simples assim:",
+   "chips": [
+    "Sem digitar pedido",
+    "Sem erro de anotação",
+    "Tudo no painel"
+   ],
+   "textoTopo": 1060,
+   "cta": "Comenta eu quero",
+   "ctaEm": 3.6,
+   "sombra": "height:54%",
+   "tempos": {
+    "lead": 0.2
+   }
+  }
+ ]
+}

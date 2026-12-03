@@ -1,0 +1,137 @@
+{
+ "musica": "jingle",
+ "cenas": [
+  {
+   "dur": 5.2,
+   "foto": "cozinheira-cansada",
+   "pos": "50% 40%",
+   "carregando": {
+    "texto": "Carregando: dono de delivery calmo no Natal…",
+    "travar": true,
+    "y": 1000
+   },
+   "lead": "Dezembro, sexta, 20h.",
+   "textoTopo": 1420,
+   "sombra": "height:62%",
+   "tempos": {
+    "lead": 0.6
+   }
+  },
+  {
+   "dur": 4.8,
+   "cor": "roxo",
+   "bokeh": [
+    "#8B5CF6",
+    "#25D366",
+    "#EC4899"
+   ],
+   "recorte": "homem-preocupado-celular",
+   "recorteSt": "height:1150px;left:50%;top:770px",
+   "bolhas": [
+    [
+     "Cliente",
+     "Tem x-tudo?",
+     90,
+     330
+    ],
+    [
+     "Maria",
+     "Manda o cardápio",
+     560,
+     420
+    ],
+    [
+     "João",
+     "Aceita Pix?",
+     120,
+     520
+    ],
+    [
+     "Cliente",
+     "Oi??",
+     640,
+     600
+    ],
+    [
+     "Ana",
+     "Quero 2 pizzas",
+     80,
+     700
+    ],
+    [
+     "Cliente",
+     "OI???",
+     620,
+     790
+    ],
+    [
+     "Pedro",
+     "Já saiu?",
+     140,
+     880
+    ],
+    [
+     "Bia",
+     "Sem cebola!!",
+     600,
+     960
+    ]
+   ],
+   "lead": "Enquanto isso, no WhatsApp…",
+   "big": [
+    "99+",
+    "mensagens"
+   ],
+   "textoTopo": 1340,
+   "tempos": {
+    "lead": 0.4,
+    "big": 2.2
+   }
+  },
+  {
+   "dur": 4.4,
+   "foto": "mulher-estressada-cozinha",
+   "pos": "29% 50%",
+   "lead": "Status do dono:",
+   "big": [
+    "travado",
+    "em 99%"
+   ]
+  },
+  {
+   "dur": 5.4,
+   "foto": "dono-balcao",
+   "pos": "50% 20%",
+   "carregando": {
+    "texto": "Carregando: dono de delivery calmo no Natal…",
+    "travar": false,
+    "y": 1040
+   },
+   "lead": "Com o robô no WhatsApp:",
+   "textoTopo": 1450,
+   "tempos": {
+    "lead": 2.4
+   },
+   "sombra": "height:70%"
+  },
+  {
+   "dur": 7.0,
+   "foto": "motoboy-amarelo",
+   "pos": "59% 50%",
+   "logo": true,
+   "lead": "Com o EstimaFood:",
+   "chips": [
+    "Robô responde no WhatsApp",
+    "Pedido pelo link da loja",
+    "Comanda sai sozinha"
+   ],
+   "textoTopo": 1060,
+   "cta": "Comenta eu quero",
+   "ctaEm": 3.6,
+   "sombra": "height:54%",
+   "tempos": {
+    "lead": 0.2
+   }
+  }
+ ]
+}
