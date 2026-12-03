@@ -1,0 +1,181 @@
+{
+ "musica": "now-thats-automation",
+ "musicaInicio": 40,
+ "cenas": [
+  {
+   "dur": 4.4,
+   "versus": {
+    "foto1": "homem-preocupado-celular",
+    "pos1": "36% 35%",
+    "rot1": "Antes",
+    "foto2": "dono-balcao",
+    "pos2": "50% 22%",
+    "rot2": "Depois",
+    "em": 1.6
+   },
+   "semSombra": true,
+   "falas": [
+    [
+     "narrador",
+     "Antes… e depois.",
+     "dramático e divertido"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8,
+   "sync": {
+    "versus": "depois"
+   }
+  },
+  {
+   "dur": 4.8,
+   "foto": "homem-irritado-celular",
+   "pos": "40% 50%",
+   "bolhas": [
+    [
+     "Cliente",
+     "Tem x-tudo?",
+     90,
+     330
+    ],
+    [
+     "Maria",
+     "Manda o cardápio",
+     560,
+     420
+    ],
+    [
+     "João",
+     "Aceita Pix?",
+     120,
+     520
+    ],
+    [
+     "Cliente",
+     "Oi??",
+     640,
+     600
+    ],
+    [
+     "Ana",
+     "Quero 2 pizzas",
+     80,
+     700
+    ]
+   ],
+   "tag": "Antes",
+   "lead": "5 mensagens pra",
+   "big": [
+    "um pedido"
+   ],
+   "textoTopo": 1300,
+   "falas": [
+    [
+     "narrador",
+     "Antes: cinco mensagens pra um pedido.",
+     "cansado, irônico"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 4.8,
+   "foto": "mulher-estressada-cozinha",
+   "pos": "29% 50%",
+   "comanda": {
+    "linhas": [
+     "PEDIDO #???",
+     "1x X-Tudo (sem o quê?)",
+     "1x Coca… 2L ou lata?",
+     "Rua… Flores? 12?"
+    ],
+    "carimbo": "Errado",
+    "carimboEm": 2.6,
+    "st": "top:800px;left:280px"
+   },
+   "tag": "Antes",
+   "lead": "Anotado no papel…",
+   "big": [
+    "e errado"
+   ],
+   "textoTopo": 1300,
+   "falas": [
+    [
+     "narrador",
+     "Anotado no papel… e errado.",
+     "decepção cômica"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8,
+   "sync": {
+    "carimbo": "errado"
+   }
+  },
+  {
+   "dur": 5.2,
+   "cor": "roxo",
+   "bokeh": [
+    "#FF8A00",
+    "#EC4899",
+    "#FFC15A"
+   ],
+   "celular": {
+    "tela": "tela-cardapio",
+    "x": 260,
+    "y": 130,
+    "w": 560,
+    "rolar": 420,
+    "rolarEm": 1.6,
+    "rolarDur": 2.4,
+    "giro": 0
+   },
+   "tag": "Depois",
+   "lead": "1 link:",
+   "big": [
+    "o cliente",
+    "pede sozinho"
+   ],
+   "textoTopo": 1420,
+   "tamBig": 120,
+   "falas": [
+    [
+     "narrador",
+     "Depois: um link, e o cliente pede sozinho.",
+     "aliviado, sorrindo"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 7.0,
+   "foto": "mulher-cheirando-burger",
+   "pos": "50% 40%",
+   "logo": true,
+   "lead": "Com o EstimaFood:",
+   "chips": [
+    "Menos mensagem",
+    "Nada de anotar",
+    "Pedido certo"
+   ],
+   "textoTopo": 1060,
+   "cta": "Comenta eu quero",
+   "ctaEm": 3.6,
+   "sombra": "height:54%",
+   "falas": [
+    [
+     "narrador",
+     "Pedido certo, sem anotar nada. Comenta: eu quero!",
+     "animado, chamada empolgada no final"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  }
+ ],
+ "volumeMusica": 0.5,
+ "fundoNarrado": 0.16,
+ "efeitos": "digitando"
+}

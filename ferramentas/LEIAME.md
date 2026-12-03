@@ -42,6 +42,14 @@ O Igor pediu: nada de emoji como imagem, fotos reais licenciadas, música de fun
 4. Efeitos sonoros: o próprio `video_foto.py` coloca poucos e baixos (whoosh nos cortes, digitando, notificação, carimbo, check, pop no CTA).
    NADA de batida eletrônica por cima (o Igor achou exagero).
 
+### PADRÃO ATUAL (aprovado em 03/12/2026): narrado pela voz "Echo"
+- Cada cena ganha `falas: [["narrador", "texto falado", "direção de interpretação"]]` (Papai Noel: `"noel"`). O `video_foto.py` gera a voz com o
+  modelo de áudio da OpenAI (`narracao.py`, gpt-audio-1.5, voz echo, atuando como humano), ajusta a duração da cena à fala e faz o texto da tela aparecer junto.
+- Chave: `OPENAI_API_KEY` ou /root/.openai_key (NUNCA no repositório). Domínio api.openai.com precisa estar liberado.
+- No roteiro: `"efeitos": "digitando"` (sem whoosh/pop; só o som de digitar), `"fundoNarrado": 0.16` (música BEM baixa),
+  música CC0 simples (casual-afternoon, happy-adventure, now-thats-automation) — não precisa ser de Natal.
+- Vídeo de no máximo 20 a 25 s: 4 ou 5 cenas, falas curtas. Exemplos em `exemplos-narrados/`.
+
 ## Artes (feed 1080x1350, story 1080x1920)
 
 `imgs.py` e `imgs2.py` são modelos de memes em formato de post (estilo tweet), carrosséis e stories de pergunta.

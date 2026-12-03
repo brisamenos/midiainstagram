@@ -1,0 +1,115 @@
+{
+ "musica": "casual-afternoon",
+ "cenas": [
+  {
+   "dur": 4.4,
+   "foto": "ceia-familia",
+   "pos": "50% 50%",
+   "neve": true,
+   "tag": "24 de dezembro, 23h",
+   "lead": "Todo mundo na ceia:",
+   "big": [
+    "Feliz",
+    "Natal!"
+   ],
+   "falas": [
+    [
+     "narrador",
+     "Vinte e quatro de dezembro. Todo mundo na ceia: Feliz Natal!",
+     "alegre e festivo"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 5.8,
+   "foto": "cozinheira-cansada",
+   "pos": "50% 40%",
+   "chat": {
+    "nome": "Cliente",
+    "msgs": [
+     "Ainda tá aberto?",
+     "Quero 3 pizzas pra ceia"
+    ],
+    "y": 700
+   },
+   "lead": "Eu, no delivery:",
+   "big": [
+    "23h59"
+   ],
+   "textoTopo": 1330,
+   "tempos": {
+    "lead": 3.0,
+    "big": 3.5
+   },
+   "falas": [
+    [
+     "narrador",
+     "E eu, no delivery… onze e cinquenta e nove.",
+     "cansado, com humor"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 5.4,
+   "foto": "noel-relogio",
+   "pos": "66% 50%",
+   "modo": "dolly",
+   "origem": "42% 40%",
+   "sobre": "Papai Noel, olhando o relógio:",
+   "big": [
+    "“Meu filho,",
+    "tá na hora",
+    "de automatizar.”"
+   ],
+   "tamBig": 104,
+   "textoTopo": 1150,
+   "falas": [
+    [
+     "narrador",
+     "E o Papai Noel, olhando o relógio:",
+     "suspense, mais baixo"
+    ],
+    [
+     "noel",
+     "Meu filho… tá na hora de automatizar.",
+     "carinhoso, puxão de orelha"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 7.0,
+   "foto": "mulher-cheirando-burger",
+   "pos": "50% 40%",
+   "logo": true,
+   "lead": "Esse ano, a ceia é sua:",
+   "chips": [
+    "Pedido pelo link, 24 horas",
+    "Robô responde por você",
+    "Comanda sai sozinha"
+   ],
+   "textoTopo": 1060,
+   "cta": "Comenta eu quero",
+   "ctaEm": 3.6,
+   "sombra": "height:54%",
+   "falas": [
+    [
+     "narrador",
+     "Esse ano, a ceia é sua. Comenta: eu quero!",
+     "acolhedor e animado, chamada empolgada no final"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  }
+ ],
+ "musicaInicio": 70,
+ "volumeMusica": 0.5,
+ "fundoNarrado": 0.16,
+ "efeitos": "digitando"
+}

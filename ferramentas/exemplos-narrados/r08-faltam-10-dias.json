@@ -1,0 +1,130 @@
+{
+ "musica": "casual-afternoon",
+ "cenas": [
+  {
+   "dur": 4.6,
+   "foto": "noel-relogio",
+   "pos": "66% 50%",
+   "modo": "dolly",
+   "origem": "42% 40%",
+   "sobre": "Papai Noel, olhando o relógio:",
+   "numero": {
+    "rot": "Faltam",
+    "valor": "10",
+    "desc": "dias pro Natal",
+    "y": 1060
+   },
+   "semSombra": false,
+   "falas": [
+    [
+     "narrador",
+     "Faltam dez dias pro Natal!",
+     "com urgência divertida"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 7.6,
+   "cor": "verde",
+   "bokeh": [
+    "#FFC15A",
+    "#FF6B6B",
+    "#7CFFB2"
+   ],
+   "neve": true,
+   "lead": "Seu delivery está pronto?",
+   "textoTopo": 210,
+   "lista": {
+    "top": 470,
+    "passoY": 300,
+    "inicio": 1.0,
+    "passo": 1.4,
+    "itens": [
+     [
+      "motoboy-andando",
+      "Motoboy extra",
+      "para o dia 24 e o dia 31",
+      "26% 40%"
+     ],
+     [
+      "pizza-queijo",
+      "Combo de Natal",
+      "com foto no cardápio",
+      "82% 50%"
+     ],
+     [
+      "comandas-cozinha",
+      "Comanda automática",
+      "pra não errar no pico",
+      "50% 40%"
+     ],
+     [
+      "homem-preocupado-celular",
+      "Robô no WhatsApp",
+      "respondendo por você",
+      "36% 25%"
+     ]
+    ]
+   },
+   "falas": [
+    [
+     "narrador",
+     "Seu delivery tá pronto? Motoboy extra, combo de Natal, comanda automática e robô no WhatsApp.",
+     "checklist animado, ritmo de lista"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 4.2,
+   "foto": "mulher-estressada-cozinha",
+   "pos": "29% 50%",
+   "lead": "Faltou algum?",
+   "big": [
+    "ainda dá",
+    "tempo"
+   ],
+   "falas": [
+    [
+     "narrador",
+     "Faltou algum? Ainda dá tempo.",
+     "tranquilizando, sorrindo"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 7.0,
+   "foto": "motoboy-amarelo",
+   "pos": "59% 50%",
+   "logo": true,
+   "lead": "Com o EstimaFood:",
+   "chips": [
+    "Cardápio digital pelo link",
+    "Robô no WhatsApp",
+    "Comanda automática"
+   ],
+   "textoTopo": 1060,
+   "cta": "Comenta eu quero",
+   "ctaEm": 3.6,
+   "sombra": "height:54%",
+   "falas": [
+    [
+     "narrador",
+     "Comenta: eu quero!",
+     "animado, chamada empolgada"
+    ]
+   ],
+   "durMin": 4.6,
+   "folga": 0.8
+  }
+ ],
+ "musicaInicio": 110,
+ "volumeMusica": 0.5,
+ "fundoNarrado": 0.16,
+ "efeitos": "digitando"
+}

@@ -1,0 +1,153 @@
+{
+ "musica": "happy-adventure",
+ "cenas": [
+  {
+   "dur": 4.4,
+   "cor": "vermelho",
+   "neve": true,
+   "recorte": "noel-apontando",
+   "recorteSt": "height:1080px;left:50%;top:840px",
+   "lead": "Os 5 estágios do dono de delivery",
+   "big": [
+    "na véspera",
+    "de Natal"
+   ],
+   "textoTopo": 200,
+   "semSombra": true,
+   "falas": [
+    [
+     "narrador",
+     "Os cinco estágios do dono de delivery no Natal.",
+     "como apresentador de quadro de humor"
+    ]
+   ],
+   "durMin": 2.8,
+   "folga": 0.5
+  },
+  {
+   "dur": 3.9,
+   "foto": "homem-comemorando",
+   "pos": "34% 50%",
+   "tag": "1. Negação",
+   "big": [
+    "“Vai ser",
+    "tranquilo.”"
+   ],
+   "falas": [
+    [
+     "narrador",
+     "Um: negação. \"Vai ser tranquilo.\"",
+     "imitando alguém confiante demais"
+    ]
+   ],
+   "durMin": 2.6,
+   "folga": 0.5
+  },
+  {
+   "dur": 4.1,
+   "foto": "homem-irritado-celular",
+   "pos": "40% 50%",
+   "tag": "2. Raiva",
+   "big": [
+    "“Quem pede pizza",
+    "às 23h50?!”"
+   ],
+   "tamBig": 108,
+   "falas": [
+    [
+     "narrador",
+     "Dois: raiva. \"Quem pede pizza às onze e cinquenta?!\"",
+     "imitando alguém bravo, engraçado"
+    ]
+   ],
+   "durMin": 2.6,
+   "folga": 0.5
+  },
+  {
+   "dur": 3.9,
+   "foto": "homem-rezando",
+   "pos": "42% 50%",
+   "tag": "3. Barganha",
+   "big": [
+    "“Só mais",
+    "esse pedido…”"
+   ],
+   "falas": [
+    [
+     "narrador",
+     "Três: barganha. \"Só mais esse pedido…\"",
+     "suplicante, manhoso"
+    ]
+   ],
+   "durMin": 2.6,
+   "folga": 0.5
+  },
+  {
+   "dur": 3.9,
+   "foto": "mulher-estressada-cozinha",
+   "pos": "29% 50%",
+   "tag": "4. Desespero",
+   "big": [
+    "“Cadê a",
+    "comanda??”"
+   ],
+   "falas": [
+    [
+     "narrador",
+     "Quatro: desespero. \"Cadê a comanda?!\"",
+     "desesperado, engraçado"
+    ]
+   ],
+   "durMin": 2.6,
+   "folga": 0.5
+  },
+  {
+   "dur": 4.2,
+   "foto": "dono-balcao",
+   "pos": "50% 20%",
+   "tag": "5. Aceitação",
+   "big": [
+    "“Vou colocar",
+    "um sistema.”"
+   ],
+   "falas": [
+    [
+     "narrador",
+     "Cinco: aceitação. \"Vou colocar um sistema.\"",
+     "em paz, sorrindo, decidido"
+    ]
+   ],
+   "durMin": 2.6,
+   "folga": 0.5
+  },
+  {
+   "dur": 7.0,
+   "foto": "mulher-feliz-burger",
+   "pos": "50% 40%",
+   "logo": true,
+   "lead": "Com o EstimaFood:",
+   "chips": [
+    "Pedido pelo link da loja",
+    "Robô no WhatsApp",
+    "Comanda automática"
+   ],
+   "textoTopo": 1060,
+   "cta": "Comenta eu quero",
+   "ctaEm": 3.6,
+   "sombra": "height:54%",
+   "falas": [
+    [
+     "narrador",
+     "Pula direto pro cinco: comenta eu quero!",
+     "animado, chamada empolgada"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  }
+ ],
+ "musicaInicio": 10,
+ "volumeMusica": 0.5,
+ "fundoNarrado": 0.16,
+ "efeitos": "digitando"
+}

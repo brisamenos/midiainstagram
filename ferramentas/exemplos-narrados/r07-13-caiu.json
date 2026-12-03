@@ -1,0 +1,126 @@
+{
+ "musica": "casual-afternoon",
+ "cenas": [
+  {
+   "dur": 4.2,
+   "foto": "homem-dinheiro",
+   "pos": "34% 50%",
+   "lead": "Dezembro chegou e",
+   "big": [
+    "o 13º",
+    "caiu"
+   ],
+   "falas": [
+    [
+     "narrador",
+     "Dezembro… e o décimo terceiro caiu!",
+     "comemorando, empolgado"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 4.2,
+   "foto": "homem-comemorando",
+   "pos": "34% 50%",
+   "lead": "E o cliente já sabe",
+   "big": [
+    "o que vai",
+    "pedir hoje"
+   ],
+   "falas": [
+    [
+     "narrador",
+     "E o cliente já sabe o que vai pedir hoje.",
+     "maroto, sorrindo"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 4.8,
+   "foto": "mulher-chocada",
+   "pos": "53% 50%",
+   "lead": "Mas aí ele abre o seu cardápio…",
+   "big": [
+    "e é um"
+   ],
+   "big2": [
+    "PDF"
+   ],
+   "tamBig2": 220,
+   "falas": [
+    [
+     "narrador",
+     "Mas aí ele abre o seu cardápio… e é um PDF.",
+     "suspense e depois decepção cômica no \"PDF\""
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 5.4,
+   "foto": "mulher-celular-pizza",
+   "pos": "45% 50%",
+   "modo": "plano",
+   "brilho": 0.6,
+   "celular": {
+    "tela": "tela-cardapio",
+    "x": 260,
+    "y": 150,
+    "w": 560,
+    "rolar": 500,
+    "rolarEm": 1.6,
+    "rolarDur": 2.6
+   },
+   "lead": "Cardápio digital:",
+   "big": [
+    "foto, preço",
+    "e pedido"
+   ],
+   "tamBig": 112,
+   "textoTopo": 1400,
+   "falas": [
+    [
+     "narrador",
+     "Com o cardápio digital: foto, preço e pedido.",
+     "confiante, animado"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 7.0,
+   "foto": "dono-balcao",
+   "pos": "50% 20%",
+   "logo": true,
+   "lead": "Com o EstimaFood:",
+   "chips": [
+    "Pronto pro movimento do 13º",
+    "Pedido direto no painel",
+    "Comanda sai sozinha"
+   ],
+   "textoTopo": 1060,
+   "cta": "Comenta eu quero",
+   "ctaEm": 3.6,
+   "sombra": "height:54%",
+   "falas": [
+    [
+     "narrador",
+     "Comenta: eu quero!",
+     "animado, chamada empolgada"
+    ]
+   ],
+   "durMin": 4.6,
+   "folga": 0.8
+  }
+ ],
+ "musicaInicio": 90,
+ "volumeMusica": 0.5,
+ "fundoNarrado": 0.16,
+ "efeitos": "digitando"
+}

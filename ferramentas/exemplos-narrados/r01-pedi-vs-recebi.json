@@ -1,0 +1,129 @@
+{
+ "musica": "casual-afternoon",
+ "musicaInicio": 8,
+ "cenas": [
+  {
+   "dur": 4.6,
+   "versus": {
+    "foto1": "burger-escuro",
+    "pos1": "50% 58%",
+    "rot1": "O que eu pedi",
+    "foto2": "mulher-pov-caixa",
+    "pos2": "50% 40%",
+    "rot2": "O que eu recebi",
+    "em": 1.8
+   },
+   "semSombra": true,
+   "falas": [
+    [
+     "narrador",
+     "O que eu pedi… e o que eu recebi.",
+     "começa animado e termina decepcionado, quase rindo"
+    ]
+   ],
+   "durMin": 3.2,
+   "sync": {
+    "versus": "recebi"
+   },
+   "folga": 0.8
+  },
+  {
+   "dur": 4.6,
+   "foto": "mulher-caixa-decepcionada",
+   "pos": "50% 50%",
+   "tag": "O que eu recebi",
+   "lead": "Pedi sem cebola…",
+   "big": [
+    "veio com",
+    "cebola"
+   ],
+   "falas": [
+    [
+     "narrador",
+     "Pedi sem cebola… e veio com cebola.",
+     "indignado e engraçado, ênfase em \"com cebola\""
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 5.6,
+   "foto": "homem-irritado-celular",
+   "pos": "40% 50%",
+   "chat": {
+    "nome": "Cliente",
+    "msgs": [
+     "Meu troco veio errado",
+     "E cadê a coca??"
+    ],
+    "y": 700
+   },
+   "lead": "E o troco?",
+   "big": [
+    "veio errado"
+   ],
+   "textoTopo": 1330,
+   "tempos": {
+    "lead": 2.9,
+    "big": 3.4
+   },
+   "falas": [
+    [
+     "narrador",
+     "E o troco? Veio errado!",
+     "irônico e indignado, com humor"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 4.6,
+   "foto": "comandas-cozinha",
+   "pos": "50% 50%",
+   "lead": "O problema não é a cozinha.",
+   "big": [
+    "é o pedido",
+    "bagunçado"
+   ],
+   "falas": [
+    [
+     "narrador",
+     "O problema não é a cozinha. É o pedido que chega bagunçado.",
+     "sério e próximo, como quem revela o segredo"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 7.0,
+   "foto": "mulher-feliz-burger",
+   "pos": "50% 40%",
+   "logo": true,
+   "lead": "Com o cardápio digital:",
+   "chips": [
+    "Pedido pelo link",
+    "Chega certo na comanda",
+    "Troco e endereço sem erro"
+   ],
+   "textoTopo": 1060,
+   "cta": "Comenta eu quero",
+   "ctaEm": 3.6,
+   "sombra": "height:54%",
+   "falas": [
+    [
+     "narrador",
+     "Com o cardápio digital, chega certinho na comanda. Comenta: eu quero!",
+     "aliviado e animado, sorrindo; chamada empolgada no final"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  }
+ ],
+ "volumeMusica": 0.5,
+ "fundoNarrado": 0.16,
+ "efeitos": "digitando"
+}

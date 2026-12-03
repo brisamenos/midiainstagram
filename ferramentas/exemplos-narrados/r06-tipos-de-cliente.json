@@ -1,0 +1,126 @@
+{
+ "musica": "happy-adventure",
+ "cenas": [
+  {
+   "dur": 4.0,
+   "foto": "mulher-rindo-apontando",
+   "pos": "45% 50%",
+   "lead": "Tipos de cliente",
+   "big": [
+    "no Natal"
+   ],
+   "tag": "Qual é o seu?",
+   "falas": [
+    [
+     "narrador",
+     "Tipos de cliente no Natal. Qual é o seu?",
+     "divertido, como quem começa uma fofoca"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 5.4,
+   "foto": "homem-audio",
+   "pos": "30% 50%",
+   "chat": {
+    "nome": "Cliente",
+    "msgs": [
+     "▶ ━━━━━━━━━━ 3:58"
+    ],
+    "y": 720,
+    "audio": true
+   },
+   "tag": "O do áudio",
+   "lead": "4 minutos pra pedir",
+   "big": [
+    "uma coca"
+   ],
+   "textoTopo": 1290,
+   "tempos": {
+    "tag": 1.7,
+    "lead": 2.0,
+    "big": 2.6
+   },
+   "falas": [
+    [
+     "narrador",
+     "O do áudio: quatro minutos pra pedir uma coca.",
+     "incrédulo, rindo"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 4.6,
+   "foto": "homem-dinheiro",
+   "pos": "34% 50%",
+   "tag": "O do troco",
+   "lead": "Pedido de R$ 25:",
+   "big": [
+    "“Tem troco",
+    "pra 200?”"
+   ],
+   "falas": [
+    [
+     "narrador",
+     "O do troco: pedido de vinte e cinco reais… \"tem troco pra duzentos?\"",
+     "irônico, imitando o cliente"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 4.6,
+   "foto": "mulher-chocada",
+   "pos": "53% 50%",
+   "tag": "O da última hora",
+   "lead": "Pede às 23h50 e pergunta:",
+   "big": [
+    "“Ainda dá",
+    "tempo?”"
+   ],
+   "falas": [
+    [
+     "narrador",
+     "O da última hora: pede onze e cinquenta e pergunta: \"ainda dá tempo?\"",
+     "imitando o cliente com voz inocente"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 7.0,
+   "foto": "dono-balcao",
+   "pos": "50% 20%",
+   "logo": true,
+   "lead": "Com o cardápio digital:",
+   "chips": [
+    "Pedido completo pelo link",
+    "Endereço e troco no pedido",
+    "Sem áudio, sem bagunça"
+   ],
+   "textoTopo": 1060,
+   "cta": "Comenta eu quero",
+   "ctaEm": 3.6,
+   "sombra": "height:54%",
+   "falas": [
+    [
+     "narrador",
+     "Com o cardápio digital, o pedido chega completo. Comenta: eu quero!",
+     "animado, chamada empolgada no final"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  }
+ ],
+ "musicaInicio": 40,
+ "volumeMusica": 0.5,
+ "fundoNarrado": 0.16,
+ "efeitos": "digitando"
+}

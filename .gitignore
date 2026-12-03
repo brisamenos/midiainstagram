@@ -1,3 +1,4 @@
 ferramentas/fotos/
 *.parcial.mp4
 __pycache__/
+ferramentas/.cache-voz/

@@ -10,9 +10,9 @@ body{margin:0}
 .leg{position:absolute;left:50px;right:50px;text-align:center;color:#fff}
 .lead{font-weight:800;font-size:58px;line-height:1.15;text-shadow:0 4px 18px rgba(0,0,0,.7)}
 .big{font-family:Shoulders;font-weight:900;text-transform:uppercase;line-height:.92;font-size:136px}
-.big .ln{display:block;white-space:nowrap;padding-top:.17em;margin-top:-.17em}
+.big .ln{display:block;white-space:nowrap;padding-top:.2em;margin-top:-.2em}
 .w{display:inline-block;transform-origin:50% 70%}
-.gr .w{color:transparent;background:linear-gradient(90deg,#FFB000,#FF5A1F 45%,#FF3D8B);-webkit-background-clip:text;background-clip:text;padding-top:.17em;margin-top:-.17em}
+.gr .w{color:transparent;background:linear-gradient(90deg,#FFB000,#FF5A1F 45%,#FF3D8B);background-repeat:no-repeat;-webkit-background-clip:text;background-clip:text;padding:.32em .02em .16em;margin:-.32em -.02em -.16em}
 .big.gr{filter:drop-shadow(0 6px 22px rgba(0,0,0,.55))}
 .tag{display:inline-block;font-weight:800;font-size:34px;color:#fff;background:rgba(255,255,255,.14);border:2px solid rgba(255,255,255,.4);border-radius:999px;padding:10px 26px 12px;margin-bottom:24px}
 .neve,.bok{position:absolute;left:0;top:0;border-radius:50%}

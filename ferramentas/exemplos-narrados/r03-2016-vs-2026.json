@@ -1,0 +1,120 @@
+{
+ "musica": "casual-afternoon",
+ "musicaInicio": 50,
+ "cenas": [
+  {
+   "dur": 4.6,
+   "foto": "atendente-telefone",
+   "pos": "79% 50%",
+   "tag": "2016",
+   "lead": "Pedido por telefone…",
+   "big": [
+    "anotado",
+    "no papel"
+   ],
+   "falas": [
+    [
+     "narrador",
+     "Dois mil e dezesseis: pedido por telefone, anotado no papel.",
+     "nostálgico, como quem relembra"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 5.6,
+   "foto": "homem-audio",
+   "pos": "30% 50%",
+   "chat": {
+    "nome": "Cliente",
+    "msgs": [
+     "▶ ━━━━━━━━━━ 3:58",
+     "▶ ━━━━━━━ 2:41"
+    ],
+    "y": 720,
+    "audio": true
+   },
+   "tag": "2026",
+   "lead": "Pedido por áudio de 4 minutos…",
+   "big": [
+    "anotado",
+    "no papel?!"
+   ],
+   "textoTopo": 1290,
+   "tempos": {
+    "tag": 2.6,
+    "lead": 2.8,
+    "big": 3.4
+   },
+   "falas": [
+    [
+     "narrador",
+     "Dois mil e vinte e seis: áudio de quatro minutos… e anotado no papel?!",
+     "incrédulo e engraçado"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 5.4,
+   "foto": "mulher-celular-pizza",
+   "pos": "45% 50%",
+   "modo": "plano",
+   "brilho": 0.6,
+   "celular": {
+    "tela": "tela-cardapio",
+    "x": 260,
+    "y": 150,
+    "w": 560,
+    "rolar": 500,
+    "rolarEm": 1.6,
+    "rolarDur": 2.6
+   },
+   "lead": "O 2026 de verdade:",
+   "big": [
+    "pedido pelo link"
+   ],
+   "tamBig": 112,
+   "textoTopo": 1430,
+   "falas": [
+    [
+     "narrador",
+     "O dois mil e vinte e seis de verdade é pedido pelo link.",
+     "confiante, empolgado"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  },
+  {
+   "dur": 7.0,
+   "foto": "dono-balcao",
+   "pos": "50% 20%",
+   "logo": true,
+   "lead": "Com o EstimaFood:",
+   "chips": [
+    "Cardápio digital com foto",
+    "Pedido direto no painel",
+    "Comanda impressa sozinha"
+   ],
+   "textoTopo": 1060,
+   "cta": "Comenta eu quero",
+   "ctaEm": 3.6,
+   "sombra": "height:54%",
+   "falas": [
+    [
+     "narrador",
+     "Pedido direto no painel e comanda saindo sozinha. Comenta: eu quero!",
+     "animado, chamada empolgada no final"
+    ]
+   ],
+   "durMin": 3.2,
+   "folga": 0.8
+  }
+ ],
+ "volumeMusica": 0.5,
+ "fundoNarrado": 0.16,
+ "efeitos": "digitando"
+}

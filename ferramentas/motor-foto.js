@@ -65,7 +65,13 @@ const pop=(e,d,s0=0.6)=>{e.style.opacity=cl(d/0.12);e.style.transform=`scale(${d
 function bate(ws,d,passo,forte){ws.forEach((w,i)=>{const q=d-i*passo;w.style.opacity=q>=0?1:0;w.style.transform=`scale(${q>=0?1+(forte?0.9:0.5)*(1-eo(q/0.16)):1}) translateY(${q>=0?(1-eo(q/0.16))*-18:0}px)`})}
 const gc=()=>$('#grao').getContext('2d');let GI=null;
 function grao(f){const g=gc();if(!GI)GI=g.createImageData(360,640);let s=f*9301+49297;const D=GI.data;for(let i=0;i<D.length;i+=4){s=(s*1103515245+12345)&0x7fffffff;const v=(s>>16)&255;D[i]=D[i+1]=D[i+2]=v;D[i+3]=255}g.putImageData(GI,0,0)}
+// degradê contínuo na linha inteira (cada palavra mostra o seu pedaço), calculado depois que as fontes carregam
+let GRAD=false;
+function ajustarGrad(){document.querySelectorAll('.gr .ln').forEach(ln=>{const ws=[...ln.querySelectorAll('.w')];if(!ws.length)return;
+  const x0=Math.min(...ws.map(w=>w.offsetLeft)),x1=Math.max(...ws.map(w=>w.offsetLeft+w.offsetWidth));
+  ws.forEach(w=>{w.style.backgroundSize=`${x1-x0}px 100%`;w.style.backgroundPosition=`${x0-w.offsetLeft}px 0`})});GRAD=true}
 function render(t){
+  if(!GRAD&&document.fonts&&document.fonts.status==='loaded')ajustarGrad();
   grao(Math.round(t*30)); let fl=0;
   $('#luz').style.background=`radial-gradient(40% 30% at ${20+Math.sin(t*0.7)*25}% ${15+Math.cos(t*0.5)*10}%,rgba(255,150,60,.22),transparent 70%),radial-gradient(35% 28% at ${85+Math.cos(t*0.6)*15}% ${80+Math.sin(t*0.4)*12}%,rgba(255,60,140,.18),transparent 70%)`;
   S.forEach(s=>{const c=s.c,d=t-s.t0,vis=d>=0&&d<c.dur;s.d.style.opacity=vis?1:0;if(!vis)return;const P=s.P,p=d/c.dur,dout=c.dur-d;
@@ -105,7 +111,7 @@ function render(t){
       P.load.style.transform=tremer?`translateX(${Math.sin(t*50)*4}px)`:'none'}
     if(s.vs){const v=c.versus,em=v.em??2.2;s.vs.a.im.style.transform=`scale(${1.1-0.06*p})`;s.vs.b.im.style.transform=`scale(${1.12-0.06*p})`;
       inn(s.vs.a.r,d-0.3,-20);s.vs.b.box.style.clipPath=`inset(0 ${100-eo((d-em)/0.35)*100}% 0 0)`;inn(s.vs.b.r,d-em-0.3,20)}
-    if(s.li){const a=c.lista.inicio??1.0,g=c.lista.passo??1.3;s.li.forEach((b,i)=>{const q=d-(a+i*g);b.style.opacity=cl(q/0.12);b.style.transform=`translateX(${(1-eo(q/0.3))*(i%2?700:-700)}px) rotate(${(i%2?1:-1)*1}deg)`})}
+    if(s.li){const a=c.lista.inicio??1.0,g=c.lista.passo??1.3;const tl=c.lista.tempos;s.li.forEach((b,i)=>{const q=d-(tl?tl[i]:(a+i*g));b.style.opacity=cl(q/0.12);b.style.transform=`translateX(${(1-eo(q/0.3))*(i%2?700:-700)}px) rotate(${(i%2?1:-1)*1}deg)`})}
     if(P.num){const k=c.numero;inn(P.num.querySelector('.nr'),d-0.2);const nv=P.num.querySelector('.nv');const alvo=String(k.valor);const n=parseFloat(alvo.replace(/[^\d,]/g,'').replace(',','.'));
       if(k.contar&&!isNaN(n)){nv.textContent=(k.pre||'')+Math.round(n*eo((d-0.4)/1.0)).toLocaleString('pt-BR')+(k.pos||'')}
       pop(nv,d-0.4,0.7);const nd=P.num.querySelector('.nd');if(nd)inn(nd,d-1.4)}
