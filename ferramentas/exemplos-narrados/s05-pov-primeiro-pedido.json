@@ -1,0 +1,119 @@
+{
+ "cenas": [
+  {
+   "falas": [
+    [
+     "narrador",
+     "POV: você abriu o delivery… e nada de pedido.",
+     "narrando um POV, ansioso e engraçado"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "foto": "e-roendo",
+   "pos": "37% 50%",
+   "lead": "POV: abriu o delivery e",
+   "big": [
+    "nada de",
+    "pedido"
+   ]
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Seis e meia, sete, sete e quinze…",
+     "ansioso, falando rápido, engraçado"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "foto": "e-relogio",
+   "pos": "90% 50%",
+   "lead": "18h30… 19h…",
+   "big": [
+    "19h15…"
+   ]
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Aí você manda o link do cardápio no status.",
+     "virada, confiante"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "cor": "roxo",
+   "bokeh": [
+    "#8B5CF6",
+    "#FF8A00",
+    "#EC4899"
+   ],
+   "textoTopo": 1420,
+   "lead": "Aí você manda o link",
+   "big": [
+    "do cardápio"
+   ],
+   "celular": {
+    "tela": "tela-cardapio",
+    "x": 260,
+    "y": 130,
+    "w": 560,
+    "rolar": 420,
+    "rolarEm": 1.2,
+    "rolarDur": 2.2,
+    "giro": 0
+   }
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "E a comanda não para mais.",
+     "empolgado, surpreso"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "foto": "m-out",
+   "pos": "60% 50%",
+   "lead": "E a comanda",
+   "big": [
+    "não para",
+    "mais"
+   ],
+   "brilho": 0.6,
+   "comanda": {
+    "img": "comanda"
+   },
+   "textoTopo": 1400
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Pedido pelo link. Agora vai!",
+     "comemorando, muito animado"
+    ]
+   ],
+   "durMin": 3.6,
+   "folga": 1.2,
+   "foto": "e-comemora",
+   "pos": "45% 50%",
+   "logo": true,
+   "lead": "Pedido pelo link:",
+   "big": [
+    "agora vai"
+   ],
+   "textoTopo": 1240,
+   "sombra": "height:62%"
+  }
+ ],
+ "musica": "now-thats-automation",
+ "musicaInicio": 40,
+ "volumeMusica": 0.5,
+ "fundoNarrado": 0.16,
+ "efeitos": "digitando"
+}

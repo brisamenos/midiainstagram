@@ -1,0 +1,128 @@
+{
+ "cenas": [
+  {
+   "falas": [
+    [
+     "narrador",
+     "Fotos recentes no celular de um dono de delivery.",
+     "tom de fofoca divertida, como quem mostra a galeria pro amigo"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "foto": "m-mai",
+   "pos": "40% 50%",
+   "lead": "Fotos recentes no celular",
+   "big": [
+    "do dono de",
+    "delivery"
+   ],
+   "tamBig": 120
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Domingo, oito da noite: a cozinha.",
+     "tom de fofoca divertida, como quem mostra a galeria pro amigo"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "foto": "m-out",
+   "pos": "60% 50%",
+   "tag": "Foto 1",
+   "lead": "Domingo, 20h:",
+   "big": [
+    "a cozinha"
+   ]
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "O motoboy na chuva, indo pro endereço errado.",
+     "tom de fofoca divertida, como quem mostra a galeria pro amigo"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "foto": "m-mar",
+   "pos": "52% 50%",
+   "tag": "Foto 2",
+   "lead": "Motoboy na chuva, indo pro",
+   "big": [
+    "endereço",
+    "errado"
+   ]
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Eu, depois de fechar o caixa às três da manhã.",
+     "tom de fofoca divertida, como quem mostra a galeria pro amigo, cansado"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "foto": "nao-madrugada",
+   "pos": "65% 50%",
+   "tag": "Foto 3",
+   "lead": "Eu, depois de fechar o caixa",
+   "big": [
+    "às 3h",
+    "da manhã"
+   ]
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "E essa aqui: a comanda saindo sozinha.",
+     "tom de fofoca divertida, como quem mostra a galeria pro amigo, orgulhoso"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "foto": "m-abr",
+   "pos": "50% 50%",
+   "tag": "Foto 4",
+   "lead": "A comanda saindo",
+   "big": [
+    "sozinha"
+   ],
+   "brilho": 0.6,
+   "comanda": {
+    "img": "comanda"
+   },
+   "textoTopo": 1400
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "E essa… sou eu vendo isso.",
+     "rindo, conclusão engraçada"
+    ]
+   ],
+   "durMin": 3.6,
+   "folga": 1.2,
+   "foto": "m-set",
+   "pos": "44% 50%",
+   "logo": true,
+   "lead": "E essa…",
+   "big": [
+    "sou eu",
+    "vendo isso"
+   ],
+   "textoTopo": 1240,
+   "sombra": "height:62%"
+  }
+ ],
+ "musica": "casual-afternoon",
+ "musicaInicio": 60,
+ "volumeMusica": 0.5,
+ "fundoNarrado": 0.16,
+ "efeitos": "digitando"
+}

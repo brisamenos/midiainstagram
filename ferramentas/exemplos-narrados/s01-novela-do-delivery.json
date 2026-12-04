@@ -1,0 +1,120 @@
+{
+ "cenas": [
+  {
+   "falas": [
+    [
+     "narrador",
+     "Capítulo quarenta e sete: Valentina, um hambúrguer perfeito.",
+     "narrador de novela das nove: dramático, voz grave, pausas teatrais curtas, com humor"
+    ]
+   ],
+   "durMin": 2.6,
+   "folga": 0.5,
+   "foto": "n-burger",
+   "pos": "50% 50%",
+   "tag": "Capítulo 47",
+   "lead": "Valentina era um hambúrguer",
+   "big": [
+    "perfeito"
+   ],
+   "modo": "dolly"
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Mas anotaram no papel… e ela foi parar no endereço errado.",
+     "narrador de novela das nove: dramático, voz grave, pausas teatrais curtas, com humor, ritmo ágil, sem arrastar"
+    ]
+   ],
+   "durMin": 2.6,
+   "folga": 0.5,
+   "foto": "n-campainha",
+   "pos": "70% 50%",
+   "lead": "Mas foi parar no",
+   "big": [
+    "endereço",
+    "errado"
+   ]
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "E a batata frita? Esquecida no balcão.",
+     "narrador de novela das nove: dramático, voz grave, pausas teatrais curtas, com humor, com pena"
+    ]
+   ],
+   "durMin": 2.6,
+   "folga": 0.5,
+   "foto": "n-batata",
+   "pos": "50% 45%",
+   "lead": "E a batata frita?",
+   "big": [
+    "esquecida",
+    "no balcão"
+   ],
+   "modo": "dolly"
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "No próximo capítulo: o pedido pelo link acaba com esse drama.",
+     "narrador de novela das nove: dramático, voz grave, pausas teatrais curtas, com humor, suspense de gancho"
+    ]
+   ],
+   "durMin": 2.6,
+   "folga": 0.6,
+   "cor": "roxo",
+   "bokeh": [
+    "#8B5CF6",
+    "#FF8A00",
+    "#EC4899"
+   ],
+   "textoTopo": 1420,
+   "tag": "Próximo capítulo",
+   "lead": "O pedido pelo link",
+   "big": [
+    "acaba com",
+    "o drama"
+   ],
+   "tamBig": 120,
+   "celular": {
+    "tela": "tela-cardapio",
+    "x": 260,
+    "y": 130,
+    "w": 560,
+    "rolar": 420,
+    "rolarEm": 1.2,
+    "rolarDur": 2.2,
+    "giro": 0
+   }
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Pedido certo, endereço certo. Final feliz.",
+     "narrador de novela encerrando, sorrindo, ritmo ágil"
+    ]
+   ],
+   "durMin": 3.6,
+   "folga": 1.2,
+   "foto": "v-ruiva",
+   "pos": "14% 50%",
+   "logo": true,
+   "lead": "Pedido certo, endereço certo:",
+   "big": [
+    "final feliz"
+   ],
+   "textoTopo": 1240,
+   "sombra": "height:62%"
+  }
+ ],
+ "musica": "casual-afternoon",
+ "musicaInicio": 20,
+ "volumeMusica": 0.5,
+ "fundoNarrado": 0.16,
+ "efeitos": "digitando"
+}

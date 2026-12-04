@@ -1,0 +1,205 @@
+{
+ "cenas": [
+  {
+   "falas": [
+    [
+     "narrador",
+     "Meu ano de delivery, mês a mês.",
+     "apresentador animado, ritmo rápido"
+    ]
+   ],
+   "durMin": 2.2,
+   "folga": 0.3,
+   "foto": "m-dez",
+   "pos": "50% 50%",
+   "lead": "Meu ano de delivery,",
+   "big": [
+    "mês a mês"
+   ],
+   "modo": "dolly"
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Janeiro: esse ano vai!",
+     "ritmo RÁPIDO de retrospectiva, divertido, sem pausas"
+    ]
+   ],
+   "durMin": 1.5,
+   "folga": 0.2,
+   "foto": "m-jan",
+   "pos": "55% 50%",
+   "tag": "Janeiro",
+   "big": [
+    "esse ano vai"
+   ],
+   "tamBig": 118,
+   "falaEm": 0.1
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Fevereiro: carnaval… zero pedido.",
+     "ritmo RÁPIDO de retrospectiva, divertido, sem pausas"
+    ]
+   ],
+   "durMin": 1.5,
+   "folga": 0.2,
+   "foto": "m-fev",
+   "pos": "35% 50%",
+   "tag": "Fevereiro",
+   "big": [
+    "zero pedido"
+   ],
+   "tamBig": 118,
+   "falaEm": 0.1
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Março: chuva, e o motoboy sumiu.",
+     "ritmo RÁPIDO de retrospectiva, divertido, sem pausas"
+    ]
+   ],
+   "durMin": 1.5,
+   "folga": 0.2,
+   "foto": "m-mar",
+   "pos": "52% 50%",
+   "tag": "Março",
+   "big": [
+    "motoboy",
+    "sumiu"
+   ],
+   "tamBig": 118,
+   "falaEm": 0.1
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Maio: cem mensagens no zap.",
+     "ritmo RÁPIDO de retrospectiva, divertido, sem pausas"
+    ]
+   ],
+   "durMin": 1.5,
+   "folga": 0.2,
+   "foto": "m-mai",
+   "pos": "40% 50%",
+   "tag": "Maio",
+   "big": [
+    "100 mensagens"
+   ],
+   "tamBig": 118,
+   "falaEm": 0.1
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Junho: dia de jogo, todo mundo pede junto!",
+     "ritmo RÁPIDO de retrospectiva, divertido, sem pausas"
+    ]
+   ],
+   "durMin": 1.5,
+   "folga": 0.2,
+   "foto": "m-jun",
+   "pos": "45% 50%",
+   "tag": "Junho",
+   "big": [
+    "dia de jogo"
+   ],
+   "tamBig": 118,
+   "falaEm": 0.1
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Julho: dormi no balcão.",
+     "ritmo RÁPIDO de retrospectiva, divertido, sem pausas"
+    ]
+   ],
+   "durMin": 1.5,
+   "folga": 0.2,
+   "foto": "m-jul",
+   "pos": "18% 50%",
+   "tag": "Julho",
+   "big": [
+    "dormi",
+    "no balcão"
+   ],
+   "tamBig": 118,
+   "falaEm": 0.1,
+   "textoTopo": 300,
+   "semSombra": true
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Setembro: bati a meta!",
+     "ritmo RÁPIDO de retrospectiva, divertido, sem pausas"
+    ]
+   ],
+   "durMin": 1.5,
+   "folga": 0.2,
+   "foto": "m-set",
+   "pos": "44% 50%",
+   "tag": "Setembro",
+   "big": [
+    "bati a meta"
+   ],
+   "tamBig": 118,
+   "falaEm": 0.1
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Outubro: Black Friday, caos total.",
+     "ritmo RÁPIDO de retrospectiva, divertido, sem pausas"
+    ]
+   ],
+   "durMin": 1.5,
+   "folga": 0.2,
+   "foto": "m-out",
+   "pos": "60% 50%",
+   "tag": "Outubro",
+   "big": [
+    "caos total"
+   ],
+   "tamBig": 118,
+   "falaEm": 0.1
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Dezembro: finalmente, pedido pelo link.",
+     "animado, conclusão feliz"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 1.0,
+   "foto": "m-dez",
+   "pos": "50% 50%",
+   "logo": true,
+   "lead": "Dezembro: finalmente",
+   "big": [
+    "pedido",
+    "pelo link"
+   ],
+   "textoTopo": 1240,
+   "sombra": "height:62%",
+   "tag": "Dezembro"
+  }
+ ],
+ "musica": "happy-adventure",
+ "musicaInicio": 10,
+ "volumeMusica": 0.5,
+ "fundoNarrado": 0.16,
+ "efeitos": "digitando"
+}

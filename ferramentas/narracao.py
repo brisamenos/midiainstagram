@@ -38,7 +38,8 @@ def gerar(texto, voz='narradora', direcao='', tentativas=3):
         esperado, dito = _norm(texto), [w for w in _norm(tr) if w not in ('ho', 'hum', 'ah', 'ai')]
         extra = len([w for w in dito if w not in esperado]); falta = len([w for w in esperado if w not in dito])
         cru = final + '.cru.wav'; open(cru, 'wb').write(base64.b64decode(a['data']))
-        if extra <= (2 if voz == 'noel' else 1) and falta <= 1: break   # Papai Noel pode soltar um "ho ho ho"; nada de improvisar frase
+        longo = duracao(cru) > len(texto) / 7.0 + 1.6   # muito mais longo que o texto: improvisou ou arrastou demais
+        if extra <= (2 if voz == 'noel' else 1) and falta <= 1 and not longo: break   # Papai Noel pode soltar um "ho ho ho"; nada de improvisar frase
     tmp = final + '.tmp.wav'
     subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', cru, '-af',
         'silenceremove=start_periods=1:start_threshold=-45dB:stop_periods=-1:stop_duration=0.32:stop_threshold=-42dB,'

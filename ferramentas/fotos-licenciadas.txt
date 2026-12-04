@@ -9,3 +9,35 @@ Fotos Adobe Stock (gratuitas, licença padrão) usadas nos vídeos EstimaFood
 296152843 mulher-rindo-apontando | 186340298 mulher-chocada | 573799370 mulher-pov-caixa
 
 Para baixar de novo (não gasta licença): asset_license_and_download_stock(ID, size "1600") -> asset_inline_preview(url, size 1600, jpegQuality 95) -> salvar como fotos/<nome>.jpg e rodar prep_fotos.py fotos
+563856853 comandas-cozinha | 287368666 homem-audio | 447594306 homem-rezando | 399073090 homem-dinheiro
+296152843 mulher-rindo-apontando | 186340298 mulher-chocada | 573799370 mulher-pov-caixa
+# lote 04/12/2026 (6 Reels "fora da bolha")
+n-burger 408262844
+n-campainha 374738180
+n-susto 164469644
+n-batata 308744047
+m-jan 181773192
+m-fev 315378481
+m-mar 367108635
+m-abr 232319457
+m-mai 338236597
+m-jun 251367663
+m-jul 204002965
+m-ago 358011675
+m-set 499404776
+m-out 435151899
+m-dez 185828193
+nao-mao 439158326
+nao-papel 985392005
+nao-msgs 252765273
+nao-campainha 377078563
+nao-madrugada 705025914
+nao-entregador 625085207
+e-roendo 301697870
+e-relogio 151369201
+e-comemora 251217777
+v-relogio 85325880
+v-pulso 1237134140
+v-recebe 265430739
+v-ruiva 502257697
+(licenciada mas não usada: 543693175)

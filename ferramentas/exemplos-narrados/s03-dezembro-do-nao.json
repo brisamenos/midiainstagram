@@ -1,0 +1,120 @@
+{
+ "cenas": [
+  {
+   "falas": [
+    [
+     "narrador",
+     "Esse dezembro, meu delivery aprendeu a dizer não.",
+     "firme e decidido, com humor, como quem faz uma promessa"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "foto": "nao-mao",
+   "pos": "45% 50%",
+   "lead": "Esse dezembro, meu delivery",
+   "big": [
+    "diz não"
+   ]
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Não pro pedido anotado no papel.",
+     "firme e decidido, com humor, como quem faz uma promessa"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "foto": "nao-papel",
+   "pos": "15% 50%",
+   "tag": "Não",
+   "lead": "Pro pedido anotado",
+   "big": [
+    "no papel"
+   ],
+   "modo": "dolly"
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Não pro áudio de quatro minutos.",
+     "firme e decidido, com humor, como quem faz uma promessa"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "foto": "nao-msgs",
+   "pos": "40% 50%",
+   "tag": "Não",
+   "lead": "Pro áudio de",
+   "big": [
+    "4 minutos"
+   ]
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Não pro endereço errado.",
+     "firme e decidido, com humor, como quem faz uma promessa"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "foto": "nao-campainha",
+   "pos": "0% 50%",
+   "tag": "Não",
+   "lead": "Pro endereço",
+   "big": [
+    "errado"
+   ]
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "E não pro fechamento de caixa de madrugada.",
+     "firme e decidido, com humor, como quem faz uma promessa"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "foto": "nao-madrugada",
+   "pos": "65% 50%",
+   "tag": "Não",
+   "lead": "Pro fechamento",
+   "big": [
+    "de madrugada"
+   ]
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "E sim pro pedido pelo link, com a comanda saindo sozinha.",
+     "aliviado, sorrindo, virada positiva"
+    ]
+   ],
+   "durMin": 3.6,
+   "folga": 1.2,
+   "foto": "nao-entregador",
+   "pos": "25% 40%",
+   "logo": true,
+   "lead": "E SIM pro",
+   "big": [
+    "pedido",
+    "pelo link"
+   ],
+   "textoTopo": 1240,
+   "sombra": "height:62%"
+  }
+ ],
+ "musica": "now-thats-automation",
+ "musicaInicio": 20,
+ "volumeMusica": 0.5,
+ "fundoNarrado": 0.16,
+ "efeitos": "digitando"
+}

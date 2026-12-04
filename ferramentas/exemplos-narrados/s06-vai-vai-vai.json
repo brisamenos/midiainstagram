@@ -1,0 +1,116 @@
+{
+ "cenas": [
+  {
+   "falas": [
+    [
+     "narrador",
+     "O cliente esperando o pedido: vai, vai, vai!",
+     "imitando o cliente ansioso, RÁPIDO, sem pausas, engraçado"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "foto": "v-relogio",
+   "pos": "38% 50%",
+   "lead": "O cliente esperando o pedido:",
+   "big": [
+    "vai, vai,",
+    "vai…"
+   ]
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Quarenta minutos, e o pedido ainda tá no papel.",
+     "incrédulo, com humor, ritmo ágil"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "foto": "v-pulso",
+   "pos": "47% 50%",
+   "lead": "40 minutos… e o pedido",
+   "big": [
+    "no papel"
+   ],
+   "modo": "dolly"
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Com o pedido pelo link, confirmou na hora.",
+     "aliviado, ágil"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "cor": "roxo",
+   "bokeh": [
+    "#8B5CF6",
+    "#FF8A00",
+    "#EC4899"
+   ],
+   "textoTopo": 1420,
+   "lead": "Pedido pelo link:",
+   "big": [
+    "confirmado",
+    "na hora"
+   ],
+   "celular": {
+    "tela": "tela-confirmado",
+    "x": 260,
+    "y": 130,
+    "w": 560,
+    "rolar": 0,
+    "rolarEm": 1.2,
+    "rolarDur": 2.2,
+    "giro": 0
+   }
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "E chega quentinho na casa do cliente.",
+     "satisfeito, sorrindo, ritmo ágil"
+    ]
+   ],
+   "durMin": 3.0,
+   "folga": 0.7,
+   "foto": "v-recebe",
+   "pos": "26% 50%",
+   "lead": "E chega",
+   "big": [
+    "quentinho"
+   ]
+  },
+  {
+   "falas": [
+    [
+     "narrador",
+     "Cliente feliz pede de novo.",
+     "caloroso, conclusão leve"
+    ]
+   ],
+   "durMin": 3.6,
+   "folga": 1.2,
+   "foto": "v-ruiva",
+   "pos": "14% 50%",
+   "logo": true,
+   "lead": "Cliente feliz",
+   "big": [
+    "pede",
+    "de novo"
+   ],
+   "textoTopo": 1240,
+   "sombra": "height:62%"
+  }
+ ],
+ "musica": "happy-adventure",
+ "musicaInicio": 50,
+ "volumeMusica": 0.5,
+ "fundoNarrado": 0.16,
+ "efeitos": "digitando"
+}
