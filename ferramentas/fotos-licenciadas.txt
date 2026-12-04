@@ -41,3 +41,17 @@ v-pulso 1237134140
 v-recebe 265430739
 v-ruiva 502257697
 (licenciada mas não usada: 543693175)
+c-entregador-celular 633069265
+g-garcom-apontando 513278256
+g-garconete-cloche 303397951
+g-chef-pass 500968515
+g-garcom-tablet 454203666
+noel-selfie 306982099
+noel-celular 649765025
+noel-andando 235620495
+gato 1054938114
+galo 481073303
+caixa-noel 287985185
+caixa-mao 191080459
+noel-laptop 467854104
+caixa-homem 310443147
