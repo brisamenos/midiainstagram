@@ -55,3 +55,6 @@ caixa-noel 287985185
 caixa-mao 191080459
 noel-laptop 467854104
 caixa-homem 310443147
+# lote 05/12/2026 (carrossel "2026 vai ser meu ano")
+reveillon-brinde 178657383
+cozinheira-cansada 570391611 (já licenciada)
