@@ -58,3 +58,6 @@ caixa-homem 310443147
 # lote 05/12/2026 (carrossel "2026 vai ser meu ano")
 reveillon-brinde 178657383
 cozinheira-cansada 570391611 (já licenciada)
+# lote 06/12/2026 (carrossel "trend do doce")
+morango-chocolate 604990944
+homem-preocupado-celular 635793752 (já licenciada)
