@@ -61,3 +61,6 @@ cozinheira-cansada 570391611 (já licenciada)
 # lote 06/12/2026 (carrossel "trend do doce")
 morango-chocolate 604990944
 homem-preocupado-celular 635793752 (já licenciada)
+# lote 07/12/2026 (carrossel "cartinha pro Papai Noel")
+cartinha-mao 183488830
+noel-prancheta 381401749
