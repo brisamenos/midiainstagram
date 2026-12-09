@@ -64,3 +64,7 @@ homem-preocupado-celular 635793752 (já licenciada)
 # lote 07/12/2026 (carrossel "cartinha pro Papai Noel")
 cartinha-mao 183488830
 noel-prancheta 381401749
+# lote 09/12/2026 (carrossel "2026 é o novo 2016")
+atendente-telefone 444679532 (já licenciada)
+bloquinho-caneta 280352682
+e-comemora 251217777 (já licenciada)
