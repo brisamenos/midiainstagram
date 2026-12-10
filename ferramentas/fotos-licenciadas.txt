@@ -68,3 +68,6 @@ noel-prancheta 381401749
 atendente-telefone 444679532 (já licenciada)
 bloquinho-caneta 280352682
 e-comemora 251217777 (já licenciada)
+# lote 10/12/2026 (carrossel "como farmar aura")
+dono-balcao 1892422542
+homem-preocupado-celular 635793752 (já licenciada)
