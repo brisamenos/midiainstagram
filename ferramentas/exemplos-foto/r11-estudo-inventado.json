@@ -1,0 +1,104 @@
+{
+ "musica": "jingle",
+ "cenas": [
+  {
+   "dur": 4.6,
+   "foto": "cientista-prancheta",
+   "pos": "52% 30%",
+   "modo": "paralaxe",
+   "tag": "Trend do momento",
+   "lead": "Segundo um estudo que eu",
+   "big": [
+    "acabei de",
+    "inventar:"
+   ],
+   "textoTopo": 1360,
+   "tempos": {
+    "tag": 0.3,
+    "lead": 0.6,
+    "big": 1.5
+   }
+  },
+  {
+   "dur": 5.0,
+   "foto": "dono-balcao",
+   "pos": "50% 34%",
+   "numero": {
+    "rot": "Donos de delivery que já",
+    "valor": "97%",
+    "contar": true,
+    "pos": "%",
+    "desc": "disseram “já já sai”<br>sem nem ter começado o pedido",
+    "y": 1080
+   }
+  },
+  {
+   "dur": 4.6,
+   "foto": "homem-preocupado-celular",
+   "pos": "40% 30%",
+   "numero": {
+    "rot": "Tempo médio do áudio",
+    "valor": "4 min",
+    "desc": "pra pedir uma coca de 2 litros",
+    "y": 1080
+   }
+  },
+  {
+   "dur": 4.8,
+   "foto": "cozinheira-cansada",
+   "pos": "47% 30%",
+   "numero": {
+    "rot": "Donos que fecham o caixa",
+    "valor": "3h",
+    "desc": "da manhã, na calculadora<br>(fonte: confia)",
+    "y": 1080
+   }
+  },
+  {
+   "dur": 5.2,
+   "foto": "mulher-celular-pizza",
+   "pos": "45% 50%",
+   "modo": "plano",
+   "brilho": 0.6,
+   "celular": {
+    "tela": "tela-cardapio",
+    "x": 90,
+    "y": 150,
+    "w": 520,
+    "rolar": 500,
+    "rolarEm": 1.6,
+    "rolarDur": 2.6
+   },
+   "lead": "Agora um dado de verdade:",
+   "big": [
+    "o cliente pede",
+    "sozinho no link"
+   ],
+   "tamBig": 104,
+   "textoTopo": 1400,
+   "tempos": {
+    "lead": 0.8,
+    "big": 1.6
+   }
+  },
+  {
+   "dur": 6.4,
+   "foto": "motoboy-amarelo",
+   "pos": "47% 50%",
+   "logo": true,
+   "lead": "Com o EstimaFood:",
+   "chips": [
+    "Pedido cai no painel na hora",
+    "Comanda sai sozinha",
+    "Robô responde no WhatsApp"
+   ],
+   "textoTopo": 1060,
+   "cta": "Comenta eu quero",
+   "ctaEm": 3.6,
+   "sombra": "height:54%",
+   "tempos": {
+    "lead": 0.2
+   }
+  }
+ ]
+}

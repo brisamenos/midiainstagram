@@ -74,3 +74,10 @@ homem-preocupado-celular 635793752 (já licenciada)
 # lote 11/12/2026 (carrossel "six seven / 67")
 chef-67 1834509347
 chef-celular-cozinha 483901303
+# lote 12/12/2026 (Reels "estudo que eu acabei de inventar" + carrossel "retrospectiva 2026 do delivery")
+cientista-prancheta 247768934
+dono-balcao 1892422542 (já licenciada)
+homem-preocupado-celular 635793752 (já licenciada)
+cozinheira-cansada 570391611 (já licenciada)
+mulher-celular-pizza 544235063 (já licenciada)
+motoboy-amarelo 394703095 (já licenciada)
