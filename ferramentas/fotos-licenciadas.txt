@@ -81,3 +81,6 @@ homem-preocupado-celular 635793752 (já licenciada)
 cozinheira-cansada 570391611 (já licenciada)
 mulher-celular-pizza 544235063 (já licenciada)
 motoboy-amarelo 394703095 (já licenciada)
+# lote 16/12/2026 (Reels + carrossel "sabor energético", story "faltam 2 dias") - todas já licenciadas
+homem-preocupado-celular 635793752 | bloquinho-caneta 280352682 | homem-audio 287368666 | homem-irritado-celular 611894726
+mulher-celular-pizza 544235063 | motoboy-amarelo 394703095 | noel-relogio 288519647

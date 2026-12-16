@@ -1,0 +1,141 @@
+{
+ "musica": "jingle",
+ "cenas": [
+  {
+   "dur": 4.8,
+   "foto": "homem-preocupado-celular",
+   "pos": "42% 30%",
+   "modo": "paralaxe",
+   "tag": "Meme do ano",
+   "lead": "Todo delivery tem algo com",
+   "big": [
+    "sabor",
+    "energético"
+   ],
+   "sobre": "(parece… mas não é)",
+   "sobreTop": 1660,
+   "textoTopo": 1240,
+   "tempos": {
+    "tag": 0.3,
+    "lead": 0.6,
+    "big": 1.4,
+    "sobre": 2.6
+   }
+  },
+  {
+   "dur": 5.2,
+   "foto": "bloquinho-caneta",
+   "pos": "30% 50%",
+   "modo": "dolly",
+   "comanda": {
+    "linhas": [
+     "PEDIDO #???",
+     "1x X-Tudo (sem o quê?)",
+     "1x Coca… lata ou 2L?",
+     "Rua… Flores? 12?"
+    ],
+    "carimbo": "Parece",
+    "carimboEm": 2.6,
+    "st": "top:330px;left:240px"
+   },
+   "lead": "Caderninho de pedido:",
+   "big": [
+    "sabor energético",
+    "de comanda"
+   ],
+   "tamBig": 96,
+   "textoTopo": 1330,
+   "tempos": {
+    "lead": 0.8,
+    "big": 1.5
+   }
+  },
+  {
+   "dur": 5.4,
+   "foto": "homem-audio",
+   "pos": "40% 40%",
+   "chat": {
+    "nome": "Cliente",
+    "audio": true,
+    "msgs": [
+     "Áudio 4:12",
+     "Áudio 2:47"
+    ],
+    "y": 880
+   },
+   "lead": "Áudio de 4 minutos:",
+   "big": [
+    "sabor energético",
+    "de pedido"
+   ],
+   "tamBig": 96,
+   "textoTopo": 1420,
+   "tempos": {
+    "lead": 2.4,
+    "big": 3.0
+   }
+  },
+  {
+   "dur": 4.8,
+   "foto": "homem-irritado-celular",
+   "pos": "48% 40%",
+   "lead": "Cardápio em PDF no zap:",
+   "big": [
+    "sabor energético",
+    "de cardápio"
+   ],
+   "tamBig": 96,
+   "textoTopo": 1330,
+   "tempos": {
+    "lead": 0.6,
+    "big": 1.4
+   }
+  },
+  {
+   "dur": 5.4,
+   "foto": "mulher-celular-pizza",
+   "pos": "45% 50%",
+   "modo": "plano",
+   "brilho": 0.6,
+   "celular": {
+    "tela": "tela-cardapio",
+    "x": 90,
+    "y": 150,
+    "w": 520,
+    "rolar": 500,
+    "rolarEm": 1.6,
+    "rolarDur": 2.6
+   },
+   "lead": "Agora o original:",
+   "big": [
+    "pedido pelo",
+    "link da loja"
+   ],
+   "tamBig": 104,
+   "textoTopo": 1400,
+   "tempos": {
+    "lead": 0.8,
+    "big": 1.6
+   }
+  },
+  {
+   "dur": 6.6,
+   "foto": "motoboy-amarelo",
+   "pos": "47% 50%",
+   "logo": true,
+   "lead": "Com o EstimaFood:",
+   "chips": [
+    "Pedido cai no painel na hora",
+    "Comanda sai sozinha",
+    "Robô responde no WhatsApp"
+   ],
+   "textoTopo": 1060,
+   "cta": "Comenta eu quero",
+   "ctaEm": 3.6,
+   "sombra": "height:54%",
+   "tempos": {
+    "lead": 0.2
+   }
+  }
+ ]
+}
